@@ -1,0 +1,15 @@
+export {
+  designationSchema,
+  userSchema,
+  moduleSchema,
+  permissionSchema,
+  featureSchema,
+  planSchema,
+  planFeatureSchema,
+  couponSchema,
+  emailTemplateSchema,
+  clientSchema,
+   jobProfileSchema, 
+   industrySchema,
+  termsPolicySchema,
+} from "@/validations/admin";
